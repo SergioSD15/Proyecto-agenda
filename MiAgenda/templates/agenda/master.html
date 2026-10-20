@@ -1,0 +1,15 @@
+{% load static %}
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{%block title%}{%endblock%}</title>
+        <link rel="stylesheet" href="{% static 'agenda/style.css' %}">
+    </head>
+    <body>
+        <table class="nav"><tr><th><a href="/tareas/">Ir a Inicio</a></th><th><a href="/logout/">Cerrar Sesion</a></th></tr></table>
+        <div class="container">
+        {%block content%}{% endblock %}
+        </div>
+    </body>
+</head>

@@ -1,0 +1,14 @@
+{% extends "agenda/master.html" %}
+{%block title%}Lista de Tareas {%endblock%}
+{% block menu%}{%endblock%}
+{% block content%}
+<div class="card">
+<a class="btn crear" href="crear/">Crear Tarea</a>
+<h1>Mis Tareas</h1>
+<ul class="tasks">
+{% for x in mistareas%}
+  <li><a href="detalles/{{x.id}}/">{{x.tarea}}</a><a class="del" href="/tareas/eliminar/{{x.id}}/">Eliminar</a></li>
+{%endfor%}
+</ul>
+</div>
+{%endblock%}

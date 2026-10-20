@@ -1,0 +1,14 @@
+{% extends "agenda/master.html"%}
+{% block title%} Inicio-Sesion {% endblock %}
+{%block content%}
+<div class="card narrow">
+{% if error%}
+    <p class="alert">{{error}}</p>
+{% endif %}
+    <form method='POST'>
+        {% csrf_token %}
+        {{form.as_table}}
+        <button type="submit">INICIAR SESION</button>
+    </form>
+</div>
+{%endblock%}

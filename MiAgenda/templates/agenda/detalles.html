@@ -1,0 +1,14 @@
+{% extends "agenda/master.html"%}
+{%block title%}Detalles{% endblock %}
+{% block content %}
+<h1>Nombre: {{tarea.tarea}}</h1>
+<p>Descripcion: {{tarea.descripcion}}</p>
+<p>Fecha: {{tarea.fecha}}</p>
+<p>Prioridad: {{tarea.prioridad_t}}</p>
+<p>Estado: {{tarea.estado_t}}</p>
+    <form method="post">
+        {% csrf_token %}
+        <button type="submit">Completar</button>
+    </form>
+<table><tr><th><a href="editar/">Editar</th></tr></table>
+{% endblock %}

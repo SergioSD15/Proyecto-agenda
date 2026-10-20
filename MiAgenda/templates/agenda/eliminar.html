@@ -1,0 +1,13 @@
+{%extends "agenda/master.html"%}
+{%block title%}Eliminar Tarea{% endblock %}
+{%block content%}
+<div class="card narrow">
+<h1>Eliminar {{tarea.nombre}}</h1>
+<p style="color: red;">¿Estas seguro de eliminar {{tarea.nombre}}?</p>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn-danger">Si, Eliminar</button>
+</form>
+<p><a href="/tareas/">Cancelar</a></p>
+</div>
+{%endblock%}

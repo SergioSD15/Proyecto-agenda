@@ -1,0 +1,11 @@
+{% extends "agenda/master.html"%}
+{%block title%}Registro{% endblock %}
+{%block content%}
+<div class="card narrow">
+    <form method="post">
+        {% csrf_token %}
+        {{form.as_p}}
+        <button type="submit">Registrarse</button>
+    </form>
+</div>
+{%endblock%}
