@@ -8,7 +8,7 @@ class Users(models.Model):
         return self.user
 
 class Estados(models.Model):
-    estado = models.CharField(max_length=15)
+    estado = models.CharField()
     def __str__(self):
        return self.estado
 
@@ -22,6 +22,6 @@ class Tareas(models.Model):
     descripcion = models.CharField(max_length=25)
     fecha = models.DateField()
     
-    user_t = models.ForeignKey(Users, on_delete=models.PROTECT, related_name="user_u")
+    user_t = models.ForeignKey(Users, on_delete=models.CASCADE, related_name="user_u")
     estado_t = models.ForeignKey(Estados, on_delete=models.PROTECT, related_name="estado_e")
     prioridad_t = models.ForeignKey(Prioridades, on_delete=models.PROTECT,related_name="prioridad_p")

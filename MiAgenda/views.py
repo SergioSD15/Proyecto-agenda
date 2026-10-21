@@ -55,7 +55,7 @@ def lista_tareas(request):
     if 'id' not in request.session:
         return redirect("/inicio-sesion/")#url login
     user = request.session['id']
-    mistareas = Tareas.objects.filter(user_t=user)
+    mistareas = reversed(Tareas.objects.filter(user_t=user))
     return render(request,"agenda/listatareas.html", {'mistareas':mistareas}) #añadir template tareas
 
 
