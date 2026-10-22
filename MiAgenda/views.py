@@ -35,7 +35,7 @@ def login(request):
 def logout(request):
     if 'id' in request.session:
         del request.session['id']
-    return redirect("/inicio-sesion/")
+    return redirect("/")
 def create_tarea(request):
     form = TareasForm()
     if request.method=='POST':

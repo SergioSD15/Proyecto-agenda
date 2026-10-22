@@ -1,6 +1,7 @@
 {% extends "agenda/master.html"%}
 {%block title%}Detalles{% endblock %}
 {% block content %}
+<div class="card">
 <h1>Nombre: {{tarea.tarea}}</h1>
 <p>Descripcion: {{tarea.descripcion}}</p>
 <p>Fecha: {{tarea.fecha}}</p>
@@ -11,4 +12,5 @@
         <button type="submit">Completar</button>
     </form>
 <table><tr><th><a href="editar/">Editar</th></tr></table>
+</div>
 {% endblock %}

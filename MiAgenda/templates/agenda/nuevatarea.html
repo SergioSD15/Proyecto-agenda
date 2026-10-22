@@ -1,9 +1,11 @@
 {% extends "agenda/master.html"%}
 {% block title %}Crear-Tarea{% endblock %}
 {%block content%}
+<div class="card">
 <form method="post">
     {% csrf_token %}
-    {{form.as_table}}
+    {{form.as_p}}
     <button type="submit">Crear</button>
 </form>
+</div>
 {% endblock %}
