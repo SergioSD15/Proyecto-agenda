@@ -9,7 +9,7 @@ Aplicación web desarrollada en Python con Django para crear, listar, modificar 
 * **Front-end / Recursos:** HTML y CSS
 
 ## Funcionalidades principales
-* Creación de nuevas tareas mediante formularios (`forms.py`).
+* Creación de nuevas tareas mediante formularios.
 * Listado de tareas registradas.
 * Modificación y actualización de tareas existentes.
 * Eliminación de tareas.
